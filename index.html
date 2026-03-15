@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>ASCII Finder</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="terminal">
+
+<h1>ASCII Finder</h1>
+<p>Press any key on your keyboard</p>
+
+<div class="big-key" id="bigKey">?</div>
+
+<div class="info">
+<div class="row"><span>ASCII</span><span id="ascii">-</span></div>
+<div class="row"><span>Binary</span><span id="binary">-</span></div>
+<div class="row"><span>Hex</span><span id="hex">-</span></div>
+<div class="row"><span>KeyCode</span><span id="keycode">-</span></div>
+</div>
+
+<button id="showTable">Show ASCII Table</button>
+
+</div>
+
+
+<!-- ASCII TABLE -->
+
+<div id="asciiTable" class="table-container hidden">
+
+<button id="closeTable">Close</button>
+
+<div id="tableContent"></div>
+
+</div>
+
+<audio id="keySound" src="keypress.mp3"></audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
